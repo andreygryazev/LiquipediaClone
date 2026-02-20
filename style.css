@@ -1,0 +1,243 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #202122;
+}
+
+.toc {
+    border: 1px solid #a2a9b1;
+    background-color: #f8f9fa;
+    padding: 10px;
+    display: inline-block;
+    min-width: 200px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.toc-title {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.toc ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.toc li {
+    margin-bottom: 3px;
+}
+
+a {
+    color: #0645ad;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #a2a9b1;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.navbar-brand img {
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.header-tabs {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #a2a9b1;
+    padding: 0 20px;
+    display: flex;
+}
+
+.header-tab {
+    padding: 10px 15px;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 14px;
+    color: #202122;
+}
+
+.header-tab.active {
+    border-bottom-color: #3366cc;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1.page-title {
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 5px;
+    margin-top: 5px;
+}
+
+h2 {
+    border-bottom: 1px solid #a2a9b1;
+    padding-bottom: 5px;
+    color: #d13030;
+    font-weight: normal;
+    font-size: 1.5em;
+    margin-top: 30px;
+}
+
+.page-content {
+    display: flex;
+    gap: 20px;
+}
+
+.main-column {
+    flex: 1;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.side-column {
+    width: 300px;
+}
+
+.infobox {
+    background-color: #f8f9fa;
+    border: 1px solid #a2a9b1;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.infobox-image {
+    text-align: center;
+    margin-bottom: 10px;
+    background-color: #a0a09e;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.infobox-image img {
+    height: 100%;
+    width: auto;
+}
+
+.infobox-header {
+    background-color: #eaecf0;
+    text-align: center;
+    font-weight: bold;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #c8ccd1;
+}
+
+.infobox-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.infobox-table th, .infobox-table td {
+    padding: 4px;
+    border-bottom: 1px solid #eaecf0;
+}
+
+.infobox-table th {
+    text-align: left;
+    white-space: nowrap;
+    width: 120px;
+}
+
+table.gear-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+    font-size: 12px;
+    text-align: center;
+}
+
+table.gear-table th, table.gear-table td {
+    border: 1px solid #a2a9b1;
+    padding: 5px;
+}
+
+table.gear-table th {
+    background-color: #eaecf0;
+    font-weight: bold;
+}
+
+table.gear-table .header-row th {
+    background-color: #d8d8d8;
+}
+
+.subtext {
+    font-size: 10px;
+    font-style: italic;
+    color: #54595d;
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+/* Home Page Specifics */
+.wiki-directory {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.wiki-card {
+    display: block;
+    width: 150px;
+    height: 150px;
+    background-color: #fff;
+    border: 1px solid #a2a9b1;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #333;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.wiki-card:hover {
+    background-color: #f1f1f1;
+    text-decoration: none;
+}
+
+.wiki-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.wiki-card.inactive {
+    filter: grayscale(100%);
+    opacity: 0.5;
+    pointer-events: none;
+    cursor: default;
+}
